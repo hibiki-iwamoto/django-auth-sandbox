@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>Auth Sandbox</title>
+</head>
+<body>
+
+        <header class="header">
+        Auth Sandbox
+        </header>
+
+        <h1>トップページ</h1>
+        <a href="{% url 'account_logout' %}">ログアウト</a>
+
+        <br>
+        <a href="{% url 'mfa_index' %}">MFA管理</a>
+
+        <br>
+        <footer class="footer">
+        <a href="#">プライバシー規約</a>
+        </footer>
+
+</body>
+</html>
